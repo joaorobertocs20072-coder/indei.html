@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 10px;
+    }
+
+    input[type="checkbox"]:checked + label {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    .input-area {
+      display: flex;
+      margin-top: 15px;
+    }
+
+    .input-area input {
+      flex: 1;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px 0 0 5px;
+      outline: none;
+    }
+
+    .input-area button {
+      padding: 8px;
+      border: none;
+      background: #28a745;
+      color: white;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+
+    .input-area button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Minha To-Do List</h2>
+
+  <ul>
+    <li>
+      <input type="checkbox" id="t1">
+      <label for="t1">Estudar HTML</label>
+    </li>
+    <li>
+      <input type="checkbox" id="t2">
+      <label for="t2">Praticar CSS</label>
+    </li>
+    <li>
+      <input type="checkbox" id="t3">
+      <label for="t3">Fazer exercícios</label>
+    </li>
+  </ul>
+
+  <div class="input-area">
+    <input type="text" placeholder="Nova tarefa...">
+    <button>Adicionar</button>
+  </div>
+</div>
+
+</body>
+</html>
